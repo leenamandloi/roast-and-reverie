@@ -1,0 +1,15 @@
+{
+  "name": "roast-and-reverie",
+  "private": true,
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "deploy:build": "npm run setup && npm run build",
+    "start": "npm start --prefix server"
+  }
+}
